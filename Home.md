@@ -9,3 +9,6 @@
 
 # 4. 기능 구현 (테스트 및 결과)
 [기능 구현 바로가기](https://tessssssssy.notion.site/campingOnTop-7ee5e302fc4a4e6991af9138749c1199?pvs=4)
+
+# 5. 요구 사항 명세서
+[요구 사항 명세서](https://docs.google.com/spreadsheets/d/1M9KUdkTvYwlbRystq-_26WpynnnbtVQdG6v5hFsb93Y/edit#gid=0)
